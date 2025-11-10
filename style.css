@@ -17,7 +17,7 @@
 }
 
 .logo {
-    color: goldenrod
+  color: goldenrod;
 }
 .menu {
   display: flex;
@@ -28,11 +28,11 @@
 .menu a {
   text-decoration: none;
   color: #fff;
-  transition: all 0.5s linear ;
+  transition: all 0.5s linear;
 }
 
 .menu a:hover {
-    color: goldenrod
+  color: goldenrod;
 }
 
 /* Card Style */
@@ -69,7 +69,7 @@
 .price {
   text-align: right;
   padding: 10px;
-  color: goldenrod
+  color: goldenrod;
 }
 
 .cards {
@@ -78,4 +78,53 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+}
+
+/* Form style */
+
+.form-contact {
+  max-width: 600px;
+  margin: 10px auto;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.form-item {
+  margin-bottom: 3px;
+  padding: 10px;
+}
+
+.form-item label {
+  display: block;
+  color: dodgerblue;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.form-item input,
+.form-item textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 5px;
+  outline: none;
+  border: 1px solid dodgerblue;
+}
+
+.form-item textarea {
+  padding: 25px;
+}
+
+.btn {
+  padding: 12px 18px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 18px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}
+
+.btn-submit {
+  color: #fff;
+  background-color: #000;
 }
